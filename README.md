@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,35:7f1d1d,70:b91c1c,100:ef4444&height=170&section=header&text=Hasan%20Tuna%20Yayla&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Working%20with%20Optistamp&descAlignY=62&descSize=18" alt="header banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,35:7f1d1d,70:b91c1c,100:ef4444&height=170&section=header&text=Hasan%20Tuna%20Yayla&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Embedded%20%C2%B7%20Avionics%20%C2%B7%20Ground%20Control%20Software&descAlignY=62&descSize=18" alt="header banner">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1800&color=EF4444&center=true&vCenter=true&width=580&lines=Working+with+Optistamp;Embedded+Systems+%26+Real-Time+Control;Computer+Engineering+%40+Konya+Technical+University;Heading+Toward+Defense+%26+Aerospace" alt="Typing SVG">
+  <b>Open to internship & candidate engineer roles — embedded / avionics / ground control software</b>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1800&color=EF4444&center=true&vCenter=true&width=580&lines=Open+to+Internship+%26+Candidate+Engineer+Roles;Embedded+Systems+%26+Real-Time+Control;Computer+Engineering+%40+Konya+Technical+University;Heading+Toward+Defense+%26+Aerospace" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -13,13 +17,12 @@
 
 ---
 
-### What I'm doing
+### What I've been doing
 
-- 🔧 Building **PyQt6 material characterization software** for FEA workflows at Optistamp — anisotropic yield surfaces, hardening models, forming limit curves
-- 🛫 Completed a summer internship at **ASELSAN** (Avionics & Guidance Systems), Jul–Aug 2026
-- 🎯 Working on a **laser target-tracking turret** — OpenCV/PID on the PC side, standalone ESP32 arm with a WiFi radar dashboard + Android companion app on the other
-- 🎓 Final-year Computer Engineering @ Konya Technical University
-- 🛩️ Interested in avionics and guidance systems
+- **Software Engineer @ Optistamp Engineering (Dec 2025 – Oct 2026)** — built PyQt6 material characterization software for FEA workflows: anisotropic yield surfaces, hardening models, forming limit curves
+- Completed a summer internship at **ASELSAN** (Avionics & Guidance Systems), Jul–Aug 2026
+- Final-year Computer Engineering @ Konya Technical University
+- Interested in avionics, guidance systems and ground control software
 
 ---
 
@@ -27,9 +30,12 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Laser Target-Tracking Turret** | Two-axis turret that finds and tracks a target. HSV/CSRT vision tracking with a PID loop driving servos over serial from a PC, plus a separate PC-free ESP32 variant that scans with an ultrasonic distance gradient, hosts a live WiFi radar dashboard, and pairs with a small Android app. | `Python` `OpenCV` `Arduino` `ESP32` `PlatformIO` `Android` |
-| **Sirius UAV Ground Control Station** | Desktop application handling the real-time data link between a combat UAV and the ground station. Placed **11th in Turkey** at TEKNOFEST 2025. | `Python` `PyQt5` |
+| **Laser Target-Tracking Turret** — [PC / camera](https://github.com/tunishi/esp32-lazer-takip-kamera) · [standalone ESP32](https://github.com/tunishi/esp32-lazer-takip) | Two-axis turret built two ways. **PC / camera:** the PC does all the deciding — OpenCV finds the target (HSV color or CSRT tracker), a PID / direct-mapping loop computes pan/tilt, and the microcontroller only drives the servos and laser over serial. **Standalone ESP32:** no camera, no PC — an HC-SR04 sweeps with the laser and a scan/lock state machine with hysteresis locks on when something comes inside a tunable range; tested on hardware. The ESP32 also serves a live WiFi radar dashboard, wrapped in a small Android app. | `Python` `OpenCV` `ESP32` `C++` `PlatformIO` `Android` |
+| **Sirius UAV Ground Control Station** | Team project: desktop application handling the real-time data link between a combat UAV and the ground station — target lock-on, speed and altitude telemetry. I wrote the PyQt5 interface and co-developed the communication layer. Placed **11th in Turkey** at TEKNOFEST 2025. | `Python` `PyQt5` |
+| **[MPU6050 Flight Control for FlightGear](https://github.com/tunishi/mpu_plane_control)** | Tilting an STM32 board flies an aircraft in FlightGear. The firmware fuses MPU6050 data with a complementary filter; a PC bridge reads the attitude either over USB serial or directly from the MCU's RAM through ST-Link/OpenOCD, and writes aileron/elevator/rudder into FlightGear over UDP. | `C++` `STM32` `Python` `OpenOCD` `FlightGear` |
 | **Material Strength Analyzer** | Fits nonlinear hardening models (Hollomon, Ludwik, Voce, Swift) to experimental tensile data and derives engineering parameters. | `Python` `SciPy` `NumPy` `Matplotlib` |
+| **FEA Material Characterization Suite** (Optistamp, closed source) | Desktop suite that produces material cards for FEA software: anisotropic yield surface models, hardening model fitting, forming limit curves, AutoForm-compatible export. | `Python` `PyQt6` |
+| **Other work** | [Bluetooth UGV controller](https://github.com/tunishi/ugv-controller) (Flutter app; STM32F103 + L298N vehicle) · Arduino ultrasonic radar with a Flutter phone UI · Flask internship management system (SQL Server, three-role authorization) · Steam dataset analysis (descriptive analysis, visualization, gradient descent model) | `Dart` `Flutter` `STM32` `Arduino` `Flask` `SQL Server` |
 
 ---
 
@@ -47,15 +53,6 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ---
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tunishi&show_icons=true&hide_border=true&theme=tokyonight&icon_color=0EA5E9&title_color=0EA5E9" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tunishi&layout=compact&hide_border=true&theme=tokyonight&title_color=0EA5E9" alt="Top languages">
-</div>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tunishi&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph">
-</p>
 
 <p align="center">
   <picture>
